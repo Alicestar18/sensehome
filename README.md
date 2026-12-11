@@ -1,2 +1,2 @@
 # sensehome
-IoT device monitoring and alarm platform
+IoT device monitoring & alerting platform (WIP)
